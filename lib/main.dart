@@ -2,9 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:first_app/gradient.dart';
 void main() {
   runApp(
-     MaterialApp(
+     const MaterialApp(
       home: Scaffold(
-        body: GradientContainer.purple(),
+        body: GradientContainer( 
+             Colors.deepPurple,
+           Colors.indigo, 
+        ),
       ),
     ), 
   );
